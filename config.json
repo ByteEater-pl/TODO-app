@@ -1,0 +1,4 @@
+{
+	"operationalDB": "TODOs.fdb",
+	"languageDBs": ["pl.fdb", "en.fdb"]
+}
